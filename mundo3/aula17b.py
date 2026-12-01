@@ -1,0 +1,17 @@
+lista = [2, 5, 9, 1]
+print(lista)
+lista[2] = 3
+print(lista)
+lista.append(14)
+print(lista)
+lista.sort()
+print(lista)
+lista.sort(reverse=True)
+print(lista)
+lista.insert(2, 0)
+print(lista)
+print(len(lista))
+lista.pop(2)
+print(lista)
+lista.remove(2)
+print(lista)
